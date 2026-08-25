@@ -1,0 +1,6 @@
+{
+  "name": "IoT SmartShield Helmet",
+  "description": "Interactive 3D prototype and engineering dashboard for IoT SmartShield Helmet - Enhancing Thermal Power Plant Worker Safety Through Real-Time Hazard Detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
